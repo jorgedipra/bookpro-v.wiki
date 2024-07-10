@@ -4,5 +4,5 @@ Mejora de  [README.md](https://github.com/jorgedipra/bookpro-v/blob/master/READM
 
 ### Markdown
 https://readme.so/es 
-### HTML:
+### HTML
 https://readme-ai.streamlit.app/
